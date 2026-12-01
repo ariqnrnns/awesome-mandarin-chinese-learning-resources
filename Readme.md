@@ -14,6 +14,8 @@
 - Duolingo
 - Flexi classes
 - Yoyochinese
+- [汉语慢慢学 · Hanyu Manman Xue](https://mandarinhappylearning.top) — free HSK-ordered vocabulary & grammar lessons (212 lessons, 660+ words) with audio for every example sentence and a tone-pair trainer
+
 
 ## 📗 Reading
 
