@@ -31,6 +31,7 @@
 - https://www.learnchineseez.com/
 - https://www.mdbg.net/chinese/dictionary?page=chardict
 - https://play.google.com/store/apps/details?id=com.molatra.chinesewriterlite
+- https://app.shufa.study/
 
 ## 🗣️ Speaking
 
