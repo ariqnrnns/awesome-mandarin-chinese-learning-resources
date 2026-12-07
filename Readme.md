@@ -63,6 +63,7 @@
 - [Mandarin Bean](https://mandarinbean.com/category/beginner/) — Short graded passages with audio.
 - [HSK Reading](https://hskreading.com) — Practice passages organized by HSK level.
 - [My Chinese Reading](https://mychinesereading.com/chinese-reading-material-beginners/) — Curated material for beginners.
+- [One Page Chinese](https://onepagechinese.com) — 604 illustrated Chinese graded readers across 10 levels (15 complete free readers, no login needed), with toggleable pinyin, 12-language translations, and native audio.
 
 ---
 
